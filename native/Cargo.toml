@@ -6,7 +6,7 @@ license = "MIT"
 publish = false
 
 [dependencies]
-fspy = { git = "https://github.com/voidzero-dev/vite-task.git", rev = "f863da7b7c3a386abd9e980063192abf0ee7e0e5" }
+fspy = { git = "https://github.com/voidzero-dev/vite-task.git", rev = "bd11071c9b80ae8b50f658f39cc1e42afbdc73f5" }
 tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
 tokio-util = "0.7"
 serde = { version = "1", features = ["derive"] }
